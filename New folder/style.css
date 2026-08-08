@@ -1,0 +1,114 @@
+/* Base Resets and Fonts */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #2ecc71; /* Medium sea green background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #666;
+  padding: 40px 20px;
+}
+
+/* Header Styling */
+.header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.header .read-tutorial {
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  font-size: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.header .read-tutorial:hover {
+  color: white;
+  border-bottom-color: white;
+}
+
+/* Grid Dashboard Layout */
+.grid-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr; /* Left column, slightly wider Right column */
+  gap: 20px;
+}
+
+/* Row wrapper for the 2 smaller bottom-left cards */
+.nested-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Universal Card Design */
+.card {
+  background: white;
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-image img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+  height: 200px;
+}
+
+.card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-content h2 {
+  color: #333;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+.card-content p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  flex-grow: 1;
+}
+
+/* Footer elements inside cards */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  margin-top: 15px;
+  color: #999;
+}
+
+/* Text-only variant adjustments */
+.text-only-card {
+  justify-content: center;
+}
+
+/* Responsive adjustments for mobile screens */
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+  }
+  .nested-row {
+    grid-template-columns: 1fr;
+  }
+}
